@@ -17,6 +17,7 @@
 * [DanielLaunches](https://daniellaunches.com/) – Launch platform for founders to submit products, get a permanent launch page, and track traffic.
 * [Nick Launches](https://nicklaunches.com/) – Launch platform for founders to showcase new products, connect with builders, and earn backlinks.
 * [Noonlaunch](https://noonlaunch.com/) – Product launch platform to help you get cited in AI search engines with permanent do-follow backlink to rank you higher in Google.
+* [CodeTrendy](https://codetrendy.com/) – Directory where builders list and discover new startups, dev tools and online products, each with a permanent listing page.
 ---
 
 ## 🤖 AI Agent Directories
