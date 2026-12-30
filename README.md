@@ -17,6 +17,7 @@
 * [DanielLaunches](https://daniellaunches.com/) – Launch platform for founders to submit products, get a permanent launch page, and track traffic.
 * [Nick Launches](https://nicklaunches.com/) – Launch platform for founders to showcase new products, connect with builders, and earn backlinks.
 * [Noonlaunch](https://noonlaunch.com/) – Product launch platform to help you get cited in AI search engines with permanent do-follow backlink to rank you higher in Google.
+* [Altworthy](https://altworthy.com/submit) – Free directory for software outside Big Tech. Makers verify their domain and readers can check who owns each product.
 ---
 
 ## 🤖 AI Agent Directories
